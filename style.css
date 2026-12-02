@@ -2,7 +2,15 @@
    1. GENEL AYARLAR (Tipografi ve Renkler)
    ========================================= */
 body {
-    background-color: #1a0b2e; /* Koyu, derin mor */
+    background-color: #10071f;
+    background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(242, 0, 137, .2), transparent 32rem),
+        radial-gradient(ellipse at 8% 75%, rgba(0, 240, 255, .12), transparent 28rem),
+        linear-gradient(rgba(0, 240, 255, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, .035) 1px, transparent 1px),
+        linear-gradient(160deg, #1a0b2e, #0c0718 75%);
+    background-size: auto, auto, 34px 34px, 34px 34px, auto;
+    background-attachment: fixed;
     color: #ffffff;
     font-family: 'Segoe UI', sans-serif;
     margin: 0;
